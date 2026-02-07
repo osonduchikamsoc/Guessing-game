@@ -1,0 +1,49 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+
+.wrapper{
+    background-color: rgba(121, 121, 215, 0.613);
+    width: 35%;
+    height: 400px;
+    margin: auto;
+    margin-top:0px;
+}
+
+.container{
+background-color: rgb(233, 224, 224);
+width:95%;
+height:100px;
+padding-top: 10px;
+border-radius: 10px;
+margin: auto;
+
+}
+
+
+.score{
+    width: 25%;
+    height: 30px;
+  border: solid 3px black; 
+  margin: auto; 
+}
+
+.input{
+    width: 70%;
+    height: 30px;
+}
+
+.game{
+font-size: 20px;
+color: rgb(18, 18, 102);
+}
+.button{
+    background-color: rgb(73, 73, 223);
+    width: 20%;
+    height: 40px;
+    border-radius: 10px;
+   margin-top: 10px;
+   margin-left: 20%;
+}
